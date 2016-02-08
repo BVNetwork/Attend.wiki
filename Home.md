@@ -1,6 +1,6 @@
 # Welcome to the Attend wiki!
 
-## For editors:
+**For editors**
 * [Creating events](https://github.com/BVNetwork/Attend/wiki/Creating-events)
 * [Working with e-mail templates](https://github.com/BVNetwork/Attend/wiki/Working-with-e-mail-templates)
 * [Event management](https://github.com/BVNetwork/Attend/wiki/Event-management)
@@ -9,7 +9,7 @@
 ***
 
 
-## For developers:
+**For developers**
 * [Installation instructions](https://github.com/BVNetwork/Attend/wiki/Installation-instructions)
 * [Creating events](https://github.com/BVNetwork/Attend/wiki/Creating-events)
 * [Working with e-mail templates](https://github.com/BVNetwork/Attend/wiki/Working-with-e-mail-templates)
