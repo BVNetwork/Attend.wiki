@@ -16,5 +16,5 @@
 * [Event management](https://github.com/BVNetwork/Attend/wiki/Event-management)
 * Creating event templates
 * [Creating custom event page type](https://github.com/BVNetwork/Attend/wiki/Create-custom-event-page-type)
-* Working with events programatically
+* [Working with events programatically](https://github.com/BVNetwork/Attend/wiki/Working-with-events-programmatically)
 
