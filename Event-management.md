@@ -1,6 +1,6 @@
 The global navigation in EPiServer will contain an Attend menu item when Attend is installed. The navigation will display four sub items:
 * Events
-    *List of all events with date filter.
+    * List of all events with date filter.
 * Participants
     * List of all participants. Date, status, e-mail and event filter.
 * Import
