@@ -3,7 +3,7 @@
 
 Events are created as pages in EPiServer. One page represents one event. You are free to place and organize event pages wherever you want in the page structure.
 
-5.1	Add an event page
+## Add an event page
 In this example we will create the page under Events on a standard Alloy demosite.
 ![Create event](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/01_CreateNew.png)
 When installing Attend, a new page type called Event Page will be available. 
@@ -31,9 +31,7 @@ To be able to create participants, a form field with the Name “email” or “
 
 
 ***
-Tips!
-More information
-Guidelines for building forms can be found in the EPiServer 7 CMS Editor User Guide: http://world.episerver.com/documentation/Items/user-guides/
+>Tips! More information: Guidelines for building forms can be found in the EPiServer 7 CMS Editor User Guide: http://world.episerver.com/documentation/Items/user-guides/
 ***
 
 ## The Event Editor
