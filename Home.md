@@ -1,9 +1,9 @@
 # Welcome to the Attend wiki!
 
 For editors:
-* Creating events
-* Working with e-mail templates
-* Event management
+* [Creating events](https://github.com/BVNetwork/Attend/wiki/Creating-events)
+* [Working with e-mail templates](https://github.com/BVNetwork/Attend/wiki/Working-with-e-mail-templates)
+* [Event management](https://github.com/BVNetwork/Attend/wiki/Event-management)
 
 
 For developers:
@@ -14,5 +14,4 @@ For developers:
 * Creating event templates
 * Creating your own event page type
 * Working with events programatically
-
 
