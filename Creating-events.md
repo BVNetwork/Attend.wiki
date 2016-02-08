@@ -42,46 +42,45 @@ When form is selected and event page is created, the Event Editor will show.
 The editor consists of six main tabs:
 
 1. Participants
-
-* Participant overview
-* Filter participants
-* Search participants
-* Select participants
-* Moving or deleting participants
-* Export participant list
-* Create new participants
-
+    * Participant overview
+    * Filter participants
+    * Search participants
+    * Select participants
+    * Moving or deleting participants
+    * Export participant list
+    * Create new participants
 2. Event details
-* Event dates
-•	Registration dates
-•	All event details
-•	Number of seats, price etc
-•	Registration status
-3.	Form
-•	XForm selection
-4.	Content
-•	Content to show when registration is
-o	Open
-o	Closed
-o	Full (no seats available)
-•	Content to show when form is submitted:
-o	When registration is confirmed
-o	When registration is registered without available seats
-5.	Sessions
-•	Session list
-•	Edit sessions
-•	Create new sessions
-6.	E-mail templates
-•	E-mail templates to use when registration is
-o	Confirmed
-o	Submitted
-o	Cancelled
-•	Notification e-mail template
-•	Send notification e-mail
-•	Global templates can be selected
+    * Event dates
+    * Registration dates
+    * All event details
+    * Number of seats, price etc
+    * Registration status
+3. Form
+    * XForm selection
+4. Content
+    * Content to show when registration is
+        * Open
+        * Closed
+        * Full (no seats available)
+    * Content to show when form is submitted:
+        * When registration is confirmed
+        * When registration is registered without available seats
+5. Sessions
+    * Session list
+    * Edit sessions
+    * Create new sessions
+6. E-mail templates
+    * E-mail templates to use when registration is
+        * Confirmed
+        * Submitted
+        * Cancelled
+    * Notification e-mail template
+    * Send notification e-mail
+    * Global templates can be selected
 
-5.3.1	Viewing participants
-The first tab of the event editor will display all participants associated to the event. Colored rows makes it easy to distinguish between participants of different statuses. Cancelled are red, and submitted (no seat reserved yet) are orange: 
- 
+## Viewing participants
+The first tab of the event editor will display all participants associated to the event. Colored rows makes it easy to distinguish between participants of different statuses. Cancelled are red, and submitted (no seat reserved yet) are orange
+
+![Event editor](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/EventEditor.png)
 
 In the editor it is possible to filter the participants on status, e-mail-address and sessions by using the drop down lists in the participant table header. It is also possible to search for participants using the free text search box.
