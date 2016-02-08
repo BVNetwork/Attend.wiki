@@ -15,6 +15,6 @@
 * [Working with e-mail templates](https://github.com/BVNetwork/Attend/wiki/Working-with-e-mail-templates)
 * [Event management](https://github.com/BVNetwork/Attend/wiki/Event-management)
 * Creating event templates
-* Creating your own event page type
+* [Creating custom event page type](https://github.com/BVNetwork/Attend/wiki/Create-custom-event-page-type)
 * Working with events programatically
 
