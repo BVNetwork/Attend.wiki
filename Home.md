@@ -7,10 +7,10 @@ For editors:
 
 
 For developers:
-* Installation instructions
-* Creating events
-* Working with e-mail templates
-* Event management
+* [Installation instructions](https://github.com/BVNetwork/Attend/wiki/Installation-instructions)
+* [Creating events](https://github.com/BVNetwork/Attend/wiki/Creating-events)
+* [Working with e-mail templates](https://github.com/BVNetwork/Attend/wiki/Working-with-e-mail-templates)
+* [Event management](https://github.com/BVNetwork/Attend/wiki/Event-management)
 * Creating event templates
 * Creating your own event page type
 * Working with events programatically
