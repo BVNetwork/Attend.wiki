@@ -30,7 +30,7 @@ To be able to create participants, a form field with the Name “email” or “
 
 
 
-*** >Tips! More information: Guidelines for building forms can be found in the EPiServer 7 CMS Editor User Guide: http://world.episerver.com/documentation/Items/user-guides/***
+>Tips! More information: Guidelines for building forms can be found in the EPiServer 7 CMS Editor User Guide: http://world.episerver.com/documentation/Items/user-guides/
 
 ## The Event Editor
 
