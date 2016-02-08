@@ -1,9 +1,12 @@
 
 **E-mail templates are used for communicating to participants about the event. The content of the e-mail can be personalized by extracting content from the form and the event page and more.**
 
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/05_EmailTemplates.png)
+
 The templates can be set up to be sent upon actions, such as participants registering for the event, cancelling the participation etc, or they can be scheduled to be sent at a specific time, or at a point in time relative to the event:
- 
- 
+
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/06_EmailEdit.png)
+
 # Editing templates
 There are two ways of editing the e-mail templates. The template could be local to the event, fully editable just for this event. It could also be global, created as a shared block reused on multiple events. 
 
@@ -33,16 +36,25 @@ Each e-mail template consists of seven properties:
 
 ## Local template
 If the e-mail template should be custom to this event, it must be created as a local template. Simply click on the template to edit it. All properties for the e-mail will be shown side by side with the edit view:
- 
+
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/07_LocalTemplate.png)
 
 ## Global templates
 If the template does not have to be customized for the current event, select a global template:
+
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/08_UseGlobalTemplate.png)
  
 To be able to select a global template, it must be created by adding a new shared block. The block could be put anywhere in the assets pane folder structure.
 
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/09_GlobalTemplate.png)
+
 In the shared Email Template Block, add the e-mail content, and publish the template.
 
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/10_PublishGlobalTemplate.png)
+
 When the shared block template is published, it can be selected by using global template:
+
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/11_SelectGlobalTemplate.png)
 
 When the global template is selected, it will be previewed on the event. The template is read only in this context, but the global template can be changed by clicking the Edit template button. Changes to the global template will affect all events using this template. 
 
@@ -51,7 +63,12 @@ When the global template is selected, it will be previewed on the event. The tem
 
 ## Fetching user data in e-mail
 When working with the content, you can access form- and event properties by using brackets: []
- 
+
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/12_Fetch01.png)
+
+![Event list](https://raw.githubusercontent.com/BVNetwork/Attend/master/doc/img/13_Fetch02.png)
+
+
 Examples of use of brackets: 
 * CurrentRegistration
     * The form field firstname: [CurrentRegistration.FirstName]
