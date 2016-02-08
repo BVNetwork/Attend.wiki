@@ -1,7 +1,4 @@
-# Creating events
-
-
-Events are created as pages in EPiServer. One page represents one event. You are free to place and organize event pages wherever you want in the page structure.
+**Events are created as pages in EPiServer. One page represents one event. You are free to place and organize event pages wherever you want in the page structure.**
 
 ## Add an event page
 In this example we will create the page under Events on a standard Alloy demosite.
