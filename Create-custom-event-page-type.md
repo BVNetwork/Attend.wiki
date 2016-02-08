@@ -7,7 +7,7 @@ If you need to extend the event page, you can create your own event page type. I
         [CultureSpecific]
         [Display(
             Name = "CRM Event",
-            Description = "User name in CRM system.",
+            Description = "Event ID in CRM system.",
             GroupName = SystemTabNames.Content,
             Order = 1)]
         public virtual string CRMEventID  { get; set; }
