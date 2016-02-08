@@ -1,4 +1,5 @@
-**E-mail templates are used for communicating to participants about the event. The content of the e-mail can be personalized by extracting content from the form and the event page and more. **
+
+**E-mail templates are used for communicating to participants about the event. The content of the e-mail can be personalized by extracting content from the form and the event page and more.**
 
 The templates can be set up to be sent upon actions, such as participants registering for the event, cancelling the participation etc, or they can be scheduled to be sent at a specific time, or at a point in time relative to the event:
  
